@@ -1,0 +1,212 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.first-banner {
+    position: relative;
+}
+
+.first-img {
+    display: block;
+    width: 100%;
+}
+
+.vac-bar {
+    position: absolute;
+    top: 33%;
+    left: 5%;
+    color: white;
+}
+
+.vac-txt {
+    text-transform: uppercase;
+    font-family: 'korolev-rounded';
+    font-size: 4.2vw;
+    font-weight: 800;
+    line-height: 74px;
+    margin-bottom: 32px;
+    margin-top: 21px;
+}
+
+.learn {
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 10px 43px;
+    font-size: 1.2rem;
+    font-family: 'korolev';
+    color: #ffff;
+    text-decoration: none;
+}
+
+.scnd-banner {
+    position: relative;
+}
+
+.scnd-img {
+    display: block;
+    width: 100%;
+}
+
+.recp-bar {
+    position: absolute;
+    top: 40%;
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+
+.recp-bar-txt {
+    width: 43%;
+    margin: auto;
+    background-color: rgba(10, 91, 43, 0.8);
+    border-radius: 100px;
+    padding: 10px 0 43px 0;
+    height: 126px;
+}
+
+.recp-txt {
+    text-transform: uppercase;
+    font-family: 'korolev';
+}
+
+.recp-in {
+    margin-bottom: px;
+    font-family: 'korolev';
+    font-size: 16px;
+    line-height: 2.8vh;
+    padding: 6px 25px;
+}
+
+.view-recp {
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 7px 36px;
+    font-size: 15px;
+    color: white;
+    font-size: 19px;
+    font-family: 'korolev';
+    text-decoration: none;
+}
+
+.thrd-banner {
+    position: relative;
+}
+
+.thrd-img {
+    display: block;
+    width: 100%;
+}
+
+.store-bar {
+    position: absolute;
+    top: 40%;
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+
+.store-bar-txt {
+    width: 45%;
+    margin: auto;
+    background-color: rgba(10, 91, 43, 0.8);
+    border-radius: 100px;
+    padding: 10px 0 43px 0;
+}
+
+.store-txt {
+    text-transform: uppercase;
+    font-family: 'korolev';
+}
+
+.find-prdct {
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 7px 36px;
+    font-size: 15px;
+    color: white;
+    font-size: 19px;
+    font-family: 'korolev';
+    text-decoration: none;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(0, 210, 198);
+    padding: 10px 20px;
+    height: 106px;
+}
+
+.logo img {
+    height: 75px;
+
+}
+
+.nav-links {
+    margin-left: 700px;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links  {
+    color: rgb(236, 227, 227);
+    text-decoration: none;
+    
+    font-weight: 500;
+    font-family: "Korolev";
+    font-size: 22px;
+
+}
+
+.social-icons {
+    margin-left: 10px;
+    background: transparent;
+}
+
+.social-icons img {
+    height: 30px;
+    /* Adjust icon size as needed */
+    border-radius: 50%;
+    background-color: #00b09f;
+
+}
+
+footer {
+    background-color: #333333;
+    /* A dark grey color from the image */
+    color: #cccccc;
+    /* A light grey for the text */
+    text-align: center;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+.footer-links {
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    color: #cccccc;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-text p {
+    font-size: 12px;
+    margin: 0;
+}
+.abc{
+    color: #fff;
+    text-decoration: none;
+}
